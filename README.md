@@ -21,7 +21,7 @@ A simple **Guessing Number Game** built using **Python**. The computer randomly 
 2. Clone this repository:
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/prince-kr-gupta/Guessing-Game.git
 ```
 
 3. Open the project folder:
